@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Responsive Pricing Cards</title>
+
+      <!-- Tailwind CSS via CDN -->
+      <script src="https://cdn.tailwindcss.com"></script>
+
+      <!--Inter font from google-->
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+      <!--Configure Tailwind -->
+      <script>
+            tailwind.config = {
+                  theme: {
+                        extend: {
+                              fontFamily: {
+                                    sans: ['Inter', 'sans-serif'],
+                              },
+                        }
+                  }
+            }
+      </script>
+
+      <style>
+            /* A simple style to ensure the custom font is applied */
+            body {
+                  font-family: 'Inter', sans-serif;
+            }
+      </style>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+      <!-- Container for the entire section -->
+      <div class="container mx-auto px-4 py-16 lg:py-24">
+
+            <!-- Header Section -->
+            <header class="text-center mb-12">
+                  <h1 class="text-4xl lg:text-5xl font-bold text-gray-800">
+                        Find the Plan That's Right for You
+                  </h1>
+                  <p class="mt-4 text-lg text-gray-600">
+                        Simple, transparent pricing. No hidden fees.
+                  </p>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                  <!-- Card 1: Basic Plan -->
+                  <div class="bg-white rounded-xl shadow-lg overflow-hidden 
+                        transition-all duration-300 ease-in-out 
+                        hover:shadow-2xl hover:-translate-y-2">
+
+                        <!-- Header and Price -->
+                        <div class="p-8">
+                              <h2 class="text-2xl font-semibold text-gray-500 uppercase">Basic</h2>
+                              <p class="mt-4 text-5xl font-bold">
+                                    $9<span class="text-lg font-normal text-gray-500">/mo</span>
+                              </p>
+                              <p class="mt-2 text-gray-600">For individuals getting started.</p>
+                        </div>
+
+                        <!-- Features List -->
+                        <div class="px-8 pb-8">
+                              <ul class="space-y-3 mb-8">
+                                    <li class="flex items-center">
+                                          <!-- Checkmark Icon -->
+                                          <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M5 13l4 4L19 7"></path>
+                                          </svg>
+                                          10 Projects
+                                    </li>
+                                    <li class="flex items-center">
+                                          <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M5 13l4 4L19 7"></path>
+                                          </svg>
+                                          5GB Storage
+                                    </li>
+                                    <li class="flex items-center text-gray-400"> <!-- Dimmed for unavailable feature -->
+                                          <svg class="w-5 h-5 text-gray-400 mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M6 18L18 6M6 6l12 12"></path>
+                                          </svg>
+                                          No Team Support
+                                    </li>
+                              </ul>
+
+                              <!-- Button -->
+                              <button class="w-full py-3 px-4 border-2 border-blue-600 text-blue-600 font-semibold rounded-lg 
+                                   hover:bg-blue-600 hover:text-white 
+                                   transition-colors duration-300">
+                                    Get Started
+                              </button>
+                        </div>
+                  </div>
+
+                  <!-- Card 2: Pro Plan (Highlighted) -->
+                  <div class="bg-blue-600 text-white rounded-xl shadow-2xl overflow-hidden 
+                        transition-all duration-300 ease-in-out 
+                        hover:-translate-y-2
+                        transform lg:scale-105"> <!-- Scales up on large screens -->
+
+                        <!-- Header and Price -->
+                        <div class="p-8">
+                              <h2 class="text-2xl font-semibold text-blue-100 uppercase">Pro</h2>
+                              <p class="mt-4 text-5xl font-bold">
+                                    $19<span class="text-lg font-normal text-blue-100">/mo</span>
+                              </p>
+                              <p class="mt-2 text-blue-100">For professionals and small teams.</p>
+                        </div>
+
+                        <!-- Features List -->
+                        <div class="px-8 pb-8">
+                              <ul class="space-y-3 mb-8">
+                                    <li class="flex items-center">
+                                          <svg class="w-5 h-5 text-white mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M5 13l4 4L19 7"></path>
+                                          </svg>
+                                          Unlimited Projects
+                                    </li>
+                                    <li class="flex items-center">
+                                          <svg class="w-5 h-5 text-white mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M5 13l4 4L19 7"></path>
+                                          </svg>
+                                          50GB Storage
+                                    </li>
+                                    <li class="flex items-center">
+                                          <svg class="w-5 h-5 text-white mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M5 13l4 4L19 7"></path>
+                                          </svg>
+                                          Basic Team Support
+                                    </li>
+                              </ul>
+
+                              <!-- Button (Inverted colors) -->
+                              <button class="w-full py-3 px-4 bg-white text-blue-600 font-semibold rounded-lg 
+                                   hover:bg-gray-100 
+                                   transition-colors duration-300">
+                                    Choose Pro
+                              </button>
+                        </div>
+                  </div>
+
+                  <!-- Card 3: Enterprise Plan -->
+                  <div class="bg-white rounded-xl shadow-lg overflow-hidden 
+                        transition-all duration-300 ease-in-out 
+                        hover:shadow-2xl hover:-translate-y-2">
+
+                        <!-- Header and Price -->
+                        <div class="p-8">
+                              <h2 class="text-2xl font-semibold text-gray-500 uppercase">Enterprise</h2>
+                              <p class="mt-4 text-5xl font-bold">
+                                    Custom
+                              </p>
+                              <p class="mt-2 text-gray-600">For large-scale organizations.</p>
+                        </div>
+
+                        <!-- Features List -->
+                        <div class="px-8 pb-8">
+                              <ul class="space-y-3 mb-8">
+                                    <li class="flex items-center">
+                                          <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M5 13l4 4L19 7"></path>
+                                          </svg>
+                                          Unlimited Everything
+                                    </li>
+                                    <li class="flex items-center">
+                                          <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M5 13l4 4L19 7"></path>
+                                          </svg>
+                                          Dedicated Support
+                                    </li>
+                                    <li class="flex items-center">
+                                          <svg class="w-5 h-5 text-green-500 mr-3" fill="none" stroke="currentColor"
+                                                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                                      d="M5 13l4 4L19 7"></path>
+                                          </svg>
+                                          Advanced Analytics
+                                    </li>
+                              </ul>
+
+                              <!-- Button -->
+                              <button class="w-full py-3 px-4 border-2 border-blue-600 text-blue-600 font-semibold rounded-lg 
+                                   hover:bg-blue-600 hover:text-white 
+                                   transition-colors duration-300">
+                                    Contact Sales
+                              </button>
+                        </div>
+                  </div>
+
+            </div>
+
+      </div>
+
+
+</body>
+
+</html>
